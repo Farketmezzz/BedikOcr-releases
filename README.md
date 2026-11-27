@@ -6,10 +6,12 @@ BedikOcr, Windows'ta oyun altyazılarını ve Webtoon metinlerini ekrandan okuyu
 
 ## Kurulum
 
-1. Windows x64 ZIP paketini yazılabilir bir klasöre çıkar.
-2. 64 bit Python 3.12 kuruluysa **BedikOcr.bat** dosyasını aç. Başlatıcı, Python ortamını ilk açılışta hazırlar.
+1. Windows x64 ZIP paketinin tamamını yazılabilir bir klasöre çıkar.
+2. Ana klasördeki **BedikOcr.exe** dosyasını aç. Python pakete dahildir.
 3. **Canlı çeviri** ekranında tarama alanını seç. Webtoon okurken hazır **Webtoon** profilini kullanabilirsin.
 
-OPUS-MT kurulumu ve Chrome cihaz içi çeviri bağlantısı **Ayarlar** bölümünde. Güncellemeler bu depodan alınır. Yeni sürüm hazır olduğunda uygulama yeniden başlatma düğmesini gösterir.
+OCR ilk kullanımda model dosyalarını indirir. OPUS-MT model indirmesi ve Chrome cihaz içi çeviri bağlantısı **Ayarlar** bölümünde. Güncellemeler bu depodan alınır. Yeni sürüm hazır olduğunda uygulama yeniden başlatma düğmesini gösterir.
+
+v0.1.1’den geçmek için yeni ZIP’i elle indir. Mevcut profilleri ve modelleri kullanmak için ZIP’i eski kurulum klasörünün üzerine çıkarıp **BedikOcr.exe** ile açabilirsin.
 
 Bu depo Windows paketlerini ve sürüm notlarını barındırır.
